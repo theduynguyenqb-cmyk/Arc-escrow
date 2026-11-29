@@ -1,4 +1,4 @@
-import artifact from '../../contracts/out/USDCEscrow.sol/USDCEscrow.json';
+import { escrowAbi } from './escrowAbi';
 
 // Arc Testnet (5042002) — for development / testing
 const TESTNET_ADDRESS = '0xed8c8c5ec0384b65ed54979f04e76d17265645ef' as const;
@@ -19,7 +19,7 @@ export function getEscrowAddress(chainId: number): `0x${string}` | undefined {
 // Components should use getEscrowAddress(chainId) for chain-aware routing.
 export const USDC_ESCROW = {
   address: TESTNET_ADDRESS,
-  abi: artifact.abi,
+  abi: escrowAbi,
 } as const;
 
 export const ESCROW_STATUS = {

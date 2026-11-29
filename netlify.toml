@@ -1,0 +1,4 @@
+[build]
+  base = "."
+  command = "bun install --frozen-lockfile && bun run build"
+  publish = "dist"
